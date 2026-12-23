@@ -20,7 +20,7 @@ jobs:
       - name: 🐍 Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.11'
 
       - name: 📦 Install all dependencies
         run: |
@@ -28,15 +28,17 @@ jobs:
           pip install pandas requests soccerdata html5lib lxml
 
       - name: ⚙️ Run EPL Match Data Extraction
+        continue-on-error: true
         env:
           FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
         run: python 02_Automated_Football_Analytics/scripts/extract_match_data.py
 
       - name: ⚙️ Run FPL Player Stats Extraction
+        continue-on-error: true
         working-directory: ./04_Fantasy_PL
         run: python scripts/extract_data.py
 
-      - name: ⚙️ Run Understat Metrics Extraction
+      - name: ⚙️ Run Understat / ESPN Shot & xG Extraction
         working-directory: ./04_Fantasy_PL
         run: python scripts/get_understat.py
 
@@ -44,10 +46,10 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          
+
           # Stage CSV outputs across both project directories
           git add 02_Automated_Football_Analytics/data/
           git add 04_Fantasy_PL/data/
-          
+
           # Commit and push only if changes exist to avoid empty commit errors
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Automated daily update: EPL, FPL, and Understat data" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Automated daily update: EPL, FPL, and xG/Shot data" && git push)

@@ -530,6 +530,20 @@ def fetch_missing_espn_matches(existing_teams: pd.DataFrame):
     return pd.DataFrame(new_team_rows, columns=TEAM_COLUMNS), pd.DataFrame(new_shot_rows, columns=SHOT_COLUMNS)
 
 
+def write_season_shot_shards(df_shots: pd.DataFrame, out_dir: str = "data"):
+    """Writes lightweight per-season shot CSV shards (shots_2627.csv, etc.) for fast PWA loads."""
+    if df_shots.empty or "season" not in df_shots.columns:
+        return
+    os.makedirs(out_dir, exist_ok=True)
+    for season_val, group in df_shots.groupby(df_shots["season"].astype(str)):
+        clean_code = re.sub(r"[^0-9]", "", str(season_val))
+        if not clean_code:
+            continue
+        shard_path = os.path.join(out_dir, f"shots_{clean_code}.csv")
+        group.to_csv(shard_path, index=False)
+        print(f"✅ Wrote shot shard {shard_path} ({len(group)} rows)")
+
+
 def extract_and_save():
     os.makedirs("data", exist_ok=True)
     teams_path = "data/team_shooting.csv"
@@ -548,6 +562,7 @@ def extract_and_save():
                 print(f"✅ Team stats saved to {teams_path} ({len(df_teams)} rows)")
             if not df_shots.empty:
                 df_shots.to_csv(shots_path, index=False)
+                write_season_shot_shards(df_shots)
                 print(f"✅ Shot events saved to {shots_path} ({len(df_shots)} rows)")
             return
         except Exception as exc:
@@ -579,8 +594,10 @@ def extract_and_save():
         combined_shots = combined_shots.drop_duplicates(subset=["game_id", "shot_id"], keep="first")
         combined_shots = combined_shots.sort_values(["season_str", "date", "minute"]).drop(columns=["season_str"])
         combined_shots.to_csv(shots_path, index=False)
+        write_season_shot_shards(combined_shots)
         print(f"✅ Updated {shots_path}: +{len(new_shots)} new shots (total {len(combined_shots)} rows)")
     else:
+        write_season_shot_shards(existing_shots)
         print(f"ℹ️ No new shots to append to {shots_path} (total {len(existing_shots)} rows)")
 
 

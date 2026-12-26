@@ -1,0 +1,52 @@
+name: FPL Self-Calibration & Rule Watcher
+
+on:
+  schedule:
+    # Runs daily at 09:30 UTC: freezes pre-deadline GW predictions, grades finished GWs,
+    # updates clamped model_calibration.json, and checks for new-season FPL API rule changes.
+    - cron: '30 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  calibrate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Data-Portfolio
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Pre-Deadline Snapshot, Post-GW Grader & Schema Watcher
+        run: python 04_Fantasy_PL/scripts/grade_and_calibrate.py
+
+      - name: Alert via GitHub Issue if FPL Rules / API Schema Changed
+        if: hashFiles('04_Fantasy_PL/data/schema_alert.txt') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -s 04_Fantasy_PL/data/schema_alert.txt ]; then
+            EXISTING=$(gh issue list --state open --search "FPL Season Rule / API Schema Change" --json number --jq 'length')
+            if [ "$EXISTING" -eq 0 ]; then
+              gh issue create \
+                --title "FPL Season Rule / API Schema Change Detected" \
+                --body-file 04_Fantasy_PL/data/schema_alert.txt
+            fi
+            rm -f 04_Fantasy_PL/data/schema_alert.txt
+          fi
+
+      - name: Commit and Push Calibration & Snapshot Updates
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add 04_Fantasy_PL/data/
+          git diff --quiet && git diff --staged --quiet || (
+            git commit -m "Automated FPL model snapshot, grading & self-calibration" && git push
+          )

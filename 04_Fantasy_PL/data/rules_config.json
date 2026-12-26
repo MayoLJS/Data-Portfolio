@@ -1,0 +1,27 @@
+{
+  "seasonVersion": "2026/27",
+  "goalPoints": {
+    "GKP": 10,
+    "DEF": 6,
+    "MID": 5,
+    "FWD": 4
+  },
+  "assistPoints": 3,
+  "cleanSheetPoints": {
+    "GKP": 4,
+    "DEF": 4,
+    "MID": 1,
+    "FWD": 0
+  },
+  "appearanceFullPoints": 2,
+  "appearanceCameoPoints": 1,
+  "defConEnabled": true,
+  "defConBonusPoints": 2,
+  "defConThresholdDef": 10,
+  "defConThresholdMidFwd": 12,
+  "goalsConcededStep": 2,
+  "yellowCardPoints": -1,
+  "transferHitCost": 4,
+  "maxBankedFreeTransfers": 5,
+  "horizonDecay": 0.94
+}

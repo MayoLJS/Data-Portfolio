@@ -1,0 +1,16 @@
+{
+  "modelVersion": "v2.0",
+  "updatedAt": "2026-12-26T16:35:56.271169+00:00",
+  "gradedGameweeks": 0,
+  "totalObservations": 0,
+  "overallMAE": null,
+  "top5CaptainAvg": null,
+  "weights": {
+    "attackScale": 1.0,
+    "defenseScale": 1.0,
+    "defConScale": 1.0,
+    "bonusScale": 1.0
+  },
+  "recentGameweeks": [],
+  "activeSelfCalibration": false
+}

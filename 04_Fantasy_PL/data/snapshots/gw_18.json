@@ -1,6 +1,6 @@
 {
   "gameweek": 18,
-  "frozenAt": "2026-12-29T04:47:29.052106+00:00",
+  "frozenAt": "2026-12-29T17:28:34.889109+00:00",
   "modelVersion": "v2.0",
   "players": [
     {
@@ -455,6 +455,17 @@
       "totalXP": 5.565
     },
     {
+      "id": 153,
+      "webName": "Disasi",
+      "position": "DEF",
+      "appXP": 1.732,
+      "attXP": 0.581,
+      "defXP": 2.034,
+      "defConXP": 1.125,
+      "bonXP": 0.083,
+      "totalXP": 5.556
+    },
+    {
       "id": 534,
       "webName": "Hume",
       "position": "DEF",
@@ -598,17 +609,6 @@
       "totalXP": 5.259
     },
     {
-      "id": 153,
-      "webName": "Disasi",
-      "position": "DEF",
-      "appXP": 1.652,
-      "attXP": 0.545,
-      "defXP": 1.907,
-      "defConXP": 1.054,
-      "bonXP": 0.077,
-      "totalXP": 5.235
-    },
-    {
       "id": 597,
       "webName": "Suzuki",
       "position": "GKP",
@@ -618,17 +618,6 @@
       "defConXP": 0.0,
       "bonXP": 0.518,
       "totalXP": 5.232
-    },
-    {
-      "id": 448,
-      "webName": "Burn",
-      "position": "DEF",
-      "appXP": 1.732,
-      "attXP": 0.481,
-      "defXP": 1.806,
-      "defConXP": 1.125,
-      "bonXP": 0.088,
-      "totalXP": 5.231
     },
     {
       "id": 536,
@@ -1027,6 +1016,17 @@
       "totalXP": 4.818
     },
     {
+      "id": 448,
+      "webName": "Burn",
+      "position": "DEF",
+      "appXP": 1.619,
+      "attXP": 0.438,
+      "defXP": 1.646,
+      "defConXP": 1.026,
+      "bonXP": 0.08,
+      "totalXP": 4.81
+    },
+    {
       "id": 149,
       "webName": "Colwill",
       "position": "DEF",
@@ -1080,6 +1080,17 @@
       "defConXP": 0.253,
       "bonXP": 0.401,
       "totalXP": 4.718
+    },
+    {
+      "id": 10,
+      "webName": "White",
+      "position": "DEF",
+      "appXP": 1.619,
+      "attXP": 0.598,
+      "defXP": 1.797,
+      "defConXP": 0.113,
+      "bonXP": 0.578,
+      "totalXP": 4.705
     },
     {
       "id": 481,
@@ -1192,6 +1203,17 @@
       "totalXP": 4.526
     },
     {
+      "id": 114,
+      "webName": "Boscagli",
+      "position": "DEF",
+      "appXP": 1.732,
+      "attXP": 0.585,
+      "defXP": 1.803,
+      "defConXP": 0.193,
+      "bonXP": 0.194,
+      "totalXP": 4.507
+    },
+    {
       "id": 502,
       "webName": "Robertson",
       "position": "DEF",
@@ -1247,17 +1269,6 @@
       "totalXP": 4.419
     },
     {
-      "id": 114,
-      "webName": "Boscagli",
-      "position": "DEF",
-      "appXP": 1.701,
-      "attXP": 0.571,
-      "defXP": 1.759,
-      "defConXP": 0.188,
-      "bonXP": 0.189,
-      "totalXP": 4.408
-    },
-    {
       "id": 239,
       "webName": "Garner",
       "position": "MID",
@@ -1302,17 +1313,6 @@
       "totalXP": 4.388
     },
     {
-      "id": 271,
-      "webName": "Muniz",
-      "position": "FWD",
-      "appXP": 1.732,
-      "attXP": 1.832,
-      "defXP": 0.0,
-      "defConXP": 0.033,
-      "bonXP": 0.784,
-      "totalXP": 4.381
-    },
-    {
       "id": 13,
       "webName": "Rice",
       "position": "MID",
@@ -1355,6 +1355,17 @@
       "defConXP": 0.446,
       "bonXP": 0.067,
       "totalXP": 4.316
+    },
+    {
+      "id": 553,
+      "webName": "Isidor",
+      "position": "FWD",
+      "appXP": 1.732,
+      "attXP": 1.872,
+      "defXP": 0.0,
+      "defConXP": 0.033,
+      "bonXP": 0.664,
+      "totalXP": 4.302
     },
     {
       "id": 372,
@@ -1478,6 +1489,17 @@
       "totalXP": 4.12
     },
     {
+      "id": 387,
+      "webName": "O'Reilly",
+      "position": "DEF",
+      "appXP": 1.359,
+      "attXP": 1.124,
+      "defXP": 1.381,
+      "defConXP": 0.046,
+      "bonXP": 0.21,
+      "totalXP": 4.12
+    },
+    {
       "id": 188,
       "webName": "Torp",
       "position": "MID",
@@ -1533,6 +1555,17 @@
       "totalXP": 4.07
     },
     {
+      "id": 634,
+      "webName": "Fernandez-Pardo",
+      "position": "FWD",
+      "appXP": 1.732,
+      "attXP": 1.743,
+      "defXP": 0.0,
+      "defConXP": 0.033,
+      "bonXP": 0.557,
+      "totalXP": 4.065
+    },
+    {
       "id": 34,
       "webName": "Pau",
       "position": "DEF",
@@ -1544,15 +1577,15 @@
       "totalXP": 4.06
     },
     {
-      "id": 553,
-      "webName": "Isidor",
+      "id": 271,
+      "webName": "Muniz",
       "position": "FWD",
-      "appXP": 1.652,
-      "attXP": 1.754,
+      "appXP": 1.619,
+      "attXP": 1.671,
       "defXP": 0.0,
-      "defConXP": 0.031,
-      "bonXP": 0.623,
-      "totalXP": 4.06
+      "defConXP": 0.03,
+      "bonXP": 0.715,
+      "totalXP": 4.035
     },
     {
       "id": 167,
@@ -1599,15 +1632,15 @@
       "totalXP": 4.007
     },
     {
-      "id": 10,
-      "webName": "White",
-      "position": "DEF",
-      "appXP": 1.424,
-      "attXP": 0.499,
-      "defXP": 1.497,
-      "defConXP": 0.095,
-      "bonXP": 0.481,
-      "totalXP": 3.996
+      "id": 512,
+      "webName": "Kudus",
+      "position": "MID",
+      "appXP": 1.732,
+      "attXP": 1.284,
+      "defXP": 0.394,
+      "defConXP": 0.165,
+      "bonXP": 0.423,
+      "totalXP": 3.997
     },
     {
       "id": 155,
@@ -1676,15 +1709,26 @@
       "totalXP": 3.942
     },
     {
-      "id": 634,
-      "webName": "Fernandez-Pardo",
-      "position": "FWD",
+      "id": 613,
+      "webName": "Ahoka",
+      "position": "MID",
       "appXP": 1.684,
-      "attXP": 1.677,
-      "defXP": 0.0,
-      "defConXP": 0.032,
-      "bonXP": 0.536,
-      "totalXP": 3.929
+      "attXP": 0.737,
+      "defXP": 0.341,
+      "defConXP": 1.081,
+      "bonXP": 0.096,
+      "totalXP": 3.939
+    },
+    {
+      "id": 213,
+      "webName": "Lerma",
+      "position": "MID",
+      "appXP": 1.489,
+      "attXP": 1.009,
+      "defXP": 0.19,
+      "defConXP": 0.912,
+      "bonXP": 0.284,
+      "totalXP": 3.884
     },
     {
       "id": 565,
@@ -1718,17 +1762,6 @@
       "defConXP": 0.0,
       "bonXP": 0.045,
       "totalXP": 3.871
-    },
-    {
-      "id": 512,
-      "webName": "Kudus",
-      "position": "MID",
-      "appXP": 1.684,
-      "attXP": 1.236,
-      "defXP": 0.379,
-      "defConXP": 0.158,
-      "bonXP": 0.407,
-      "totalXP": 3.865
     },
     {
       "id": 210,
@@ -1830,15 +1863,15 @@
       "totalXP": 3.77
     },
     {
-      "id": 387,
-      "webName": "O'Reilly",
+      "id": 119,
+      "webName": "Costinha",
       "position": "DEF",
-      "appXP": 1.262,
-      "attXP": 1.004,
-      "defXP": 1.233,
-      "defConXP": 0.041,
-      "bonXP": 0.188,
-      "totalXP": 3.727
+      "appXP": 1.424,
+      "attXP": 0.514,
+      "defXP": 1.435,
+      "defConXP": 0.312,
+      "bonXP": 0.075,
+      "totalXP": 3.759
     },
     {
       "id": 345,
@@ -1896,17 +1929,6 @@
       "totalXP": 3.678
     },
     {
-      "id": 613,
-      "webName": "Ahoka",
-      "position": "MID",
-      "appXP": 1.587,
-      "attXP": 0.679,
-      "defXP": 0.314,
-      "defConXP": 0.996,
-      "bonXP": 0.088,
-      "totalXP": 3.663
-    },
-    {
       "id": 144,
       "webName": "Gusto",
       "position": "DEF",
@@ -1949,17 +1971,6 @@
       "defConXP": 0.023,
       "bonXP": 0.849,
       "totalXP": 3.614
-    },
-    {
-      "id": 642,
-      "webName": "Thomas",
-      "position": "MID",
-      "appXP": 1.652,
-      "attXP": 1.078,
-      "defXP": 0.334,
-      "defConXP": 0.084,
-      "bonXP": 0.425,
-      "totalXP": 3.573
     },
     {
       "id": 52,
@@ -2017,17 +2028,6 @@
       "totalXP": 3.474
     },
     {
-      "id": 213,
-      "webName": "Lerma",
-      "position": "MID",
-      "appXP": 1.359,
-      "attXP": 0.883,
-      "defXP": 0.167,
-      "defConXP": 0.798,
-      "bonXP": 0.248,
-      "totalXP": 3.455
-    },
-    {
       "id": 70,
       "webName": "Kluivert",
       "position": "MID",
@@ -2048,17 +2048,6 @@
       "defConXP": 0.272,
       "bonXP": 0.144,
       "totalXP": 3.443
-    },
-    {
-      "id": 232,
-      "webName": "O'Brien",
-      "position": "DEF",
-      "appXP": 1.262,
-      "attXP": 0.391,
-      "defXP": 1.233,
-      "defConXP": 0.413,
-      "bonXP": 0.136,
-      "totalXP": 3.434
     },
     {
       "id": 593,
@@ -2092,6 +2081,17 @@
       "defConXP": 0.583,
       "bonXP": 0.347,
       "totalXP": 3.408
+    },
+    {
+      "id": 557,
+      "webName": "Tzolis",
+      "position": "MID",
+      "appXP": 1.684,
+      "attXP": 1.137,
+      "defXP": 0.299,
+      "defConXP": 0.045,
+      "bonXP": 0.235,
+      "totalXP": 3.399
     },
     {
       "id": 582,
@@ -2160,6 +2160,17 @@
       "totalXP": 3.301
     },
     {
+      "id": 316,
+      "webName": "Emersonn",
+      "position": "FWD",
+      "appXP": 1.484,
+      "attXP": 1.328,
+      "defXP": 0.0,
+      "defConXP": 0.027,
+      "bonXP": 0.455,
+      "totalXP": 3.293
+    },
+    {
       "id": 16,
       "webName": "Madueke",
       "position": "MID",
@@ -2169,6 +2180,28 @@
       "defConXP": 0.029,
       "bonXP": 0.299,
       "totalXP": 3.267
+    },
+    {
+      "id": 367,
+      "webName": "Gakpo",
+      "position": "MID",
+      "appXP": 1.214,
+      "attXP": 1.149,
+      "defXP": 0.329,
+      "defConXP": 0.066,
+      "bonXP": 0.505,
+      "totalXP": 3.263
+    },
+    {
+      "id": 9,
+      "webName": "Hincapie",
+      "position": "DEF",
+      "appXP": 1.229,
+      "attXP": 0.298,
+      "defXP": 1.219,
+      "defConXP": 0.419,
+      "bonXP": 0.08,
+      "totalXP": 3.245
     },
     {
       "id": 452,
@@ -2193,15 +2226,15 @@
       "totalXP": 3.225
     },
     {
-      "id": 119,
-      "webName": "Costinha",
-      "position": "DEF",
-      "appXP": 1.262,
-      "attXP": 0.428,
-      "defXP": 1.196,
-      "defConXP": 0.26,
-      "bonXP": 0.062,
-      "totalXP": 3.208
+      "id": 375,
+      "webName": "Nyoni",
+      "position": "MID",
+      "appXP": 1.424,
+      "attXP": 0.585,
+      "defXP": 0.256,
+      "defConXP": 0.855,
+      "bonXP": 0.083,
+      "totalXP": 3.203
     },
     {
       "id": 315,
@@ -2281,17 +2314,6 @@
       "totalXP": 3.133
     },
     {
-      "id": 14,
-      "webName": "Eze",
-      "position": "MID",
-      "appXP": 1.359,
-      "attXP": 1.017,
-      "defXP": 0.333,
-      "defConXP": 0.054,
-      "bonXP": 0.362,
-      "totalXP": 3.126
-    },
-    {
       "id": 399,
       "webName": "Cherki",
       "position": "MID",
@@ -2303,48 +2325,37 @@
       "totalXP": 3.095
     },
     {
-      "id": 9,
-      "webName": "Hincapie",
+      "id": 232,
+      "webName": "O'Brien",
       "position": "DEF",
       "appXP": 1.164,
-      "attXP": 0.274,
-      "defXP": 1.117,
-      "defConXP": 0.384,
-      "bonXP": 0.073,
-      "totalXP": 3.012
+      "attXP": 0.344,
+      "defXP": 1.085,
+      "defConXP": 0.363,
+      "bonXP": 0.12,
+      "totalXP": 3.076
     },
     {
-      "id": 557,
-      "webName": "Tzolis",
-      "position": "MID",
-      "appXP": 1.522,
-      "attXP": 0.987,
-      "defXP": 0.259,
-      "defConXP": 0.039,
-      "bonXP": 0.204,
-      "totalXP": 3.011
+      "id": 359,
+      "webName": "Gomez",
+      "position": "DEF",
+      "appXP": 1.164,
+      "attXP": 0.279,
+      "defXP": 1.042,
+      "defConXP": 0.41,
+      "bonXP": 0.093,
+      "totalXP": 2.988
     },
     {
-      "id": 428,
-      "webName": "Cunha",
+      "id": 642,
+      "webName": "Thomas",
       "position": "MID",
-      "appXP": 1.117,
-      "attXP": 1.058,
-      "defXP": 0.295,
-      "defConXP": 0.038,
-      "bonXP": 0.489,
-      "totalXP": 2.996
-    },
-    {
-      "id": 456,
-      "webName": "J.Ramsey",
-      "position": "MID",
-      "appXP": 1.489,
-      "attXP": 0.74,
-      "defXP": 0.162,
-      "defConXP": 0.324,
-      "bonXP": 0.251,
-      "totalXP": 2.967
+      "appXP": 1.424,
+      "attXP": 0.874,
+      "defXP": 0.271,
+      "defConXP": 0.068,
+      "bonXP": 0.345,
+      "totalXP": 2.982
     },
     {
       "id": 306,
@@ -2367,6 +2378,28 @@
       "defConXP": 0.6,
       "bonXP": 0.072,
       "totalXP": 2.951
+    },
+    {
+      "id": 506,
+      "webName": "Udogie",
+      "position": "DEF",
+      "appXP": 1.229,
+      "attXP": 0.348,
+      "defXP": 1.172,
+      "defConXP": 0.121,
+      "bonXP": 0.078,
+      "totalXP": 2.949
+    },
+    {
+      "id": 14,
+      "webName": "Eze",
+      "position": "MID",
+      "appXP": 1.294,
+      "attXP": 0.944,
+      "defXP": 0.31,
+      "defConXP": 0.05,
+      "bonXP": 0.336,
+      "totalXP": 2.935
     },
     {
       "id": 488,
@@ -2402,17 +2435,6 @@
       "totalXP": 2.842
     },
     {
-      "id": 430,
-      "webName": "Mount",
-      "position": "MID",
-      "appXP": 1.229,
-      "attXP": 1.083,
-      "defXP": 0.237,
-      "defConXP": 0.204,
-      "bonXP": 0.08,
-      "totalXP": 2.833
-    },
-    {
       "id": 522,
       "webName": "Gray",
       "position": "MID",
@@ -2424,6 +2446,17 @@
       "totalXP": 2.824
     },
     {
+      "id": 456,
+      "webName": "J.Ramsey",
+      "position": "MID",
+      "appXP": 1.424,
+      "attXP": 0.694,
+      "defXP": 0.152,
+      "defConXP": 0.304,
+      "bonXP": 0.236,
+      "totalXP": 2.809
+    },
+    {
       "id": 464,
       "webName": "Wissa",
       "position": "FWD",
@@ -2433,39 +2466,6 @@
       "defConXP": 0.038,
       "bonXP": 0.196,
       "totalXP": 2.791
-    },
-    {
-      "id": 367,
-      "webName": "Gakpo",
-      "position": "MID",
-      "appXP": 1.068,
-      "attXP": 0.957,
-      "defXP": 0.274,
-      "defConXP": 0.055,
-      "bonXP": 0.421,
-      "totalXP": 2.776
-    },
-    {
-      "id": 375,
-      "webName": "Nyoni",
-      "position": "MID",
-      "appXP": 1.262,
-      "attXP": 0.487,
-      "defXP": 0.213,
-      "defConXP": 0.712,
-      "bonXP": 0.069,
-      "totalXP": 2.744
-    },
-    {
-      "id": 506,
-      "webName": "Udogie",
-      "position": "DEF",
-      "appXP": 1.164,
-      "attXP": 0.319,
-      "defXP": 1.075,
-      "defConXP": 0.111,
-      "bonXP": 0.072,
-      "totalXP": 2.741
     },
     {
       "id": 377,
@@ -2545,6 +2545,17 @@
       "totalXP": 2.632
     },
     {
+      "id": 356,
+      "webName": "Virgil",
+      "position": "DEF",
+      "appXP": 0.926,
+      "attXP": 0.239,
+      "defXP": 1.044,
+      "defConXP": 0.356,
+      "bonXP": 0.066,
+      "totalXP": 2.631
+    },
+    {
       "id": 639,
       "webName": "Andr\u00e9s",
       "position": "MID",
@@ -2565,6 +2576,39 @@
       "defConXP": 0.021,
       "bonXP": 0.249,
       "totalXP": 2.622
+    },
+    {
+      "id": 458,
+      "webName": "Joelinton",
+      "position": "MID",
+      "appXP": 1.359,
+      "attXP": 0.764,
+      "defXP": 0.163,
+      "defConXP": 0.232,
+      "bonXP": 0.095,
+      "totalXP": 2.614
+    },
+    {
+      "id": 245,
+      "webName": "Dibling",
+      "position": "MID",
+      "appXP": 1.294,
+      "attXP": 0.898,
+      "defXP": 0.251,
+      "defConXP": 0.062,
+      "bonXP": 0.092,
+      "totalXP": 2.598
+    },
+    {
+      "id": 207,
+      "webName": "Mingueza",
+      "position": "DEF",
+      "appXP": 1.105,
+      "attXP": 0.187,
+      "defXP": 0.987,
+      "defConXP": 0.248,
+      "bonXP": 0.063,
+      "totalXP": 2.591
     },
     {
       "id": 184,
@@ -2598,28 +2642,6 @@
       "defConXP": 0.025,
       "bonXP": 0.264,
       "totalXP": 2.525
-    },
-    {
-      "id": 245,
-      "webName": "Dibling",
-      "position": "MID",
-      "appXP": 1.262,
-      "attXP": 0.864,
-      "defXP": 0.242,
-      "defConXP": 0.06,
-      "bonXP": 0.088,
-      "totalXP": 2.515
-    },
-    {
-      "id": 316,
-      "webName": "Emersonn",
-      "position": "FWD",
-      "appXP": 1.113,
-      "attXP": 0.996,
-      "defXP": 0.0,
-      "defConXP": 0.02,
-      "bonXP": 0.341,
-      "totalXP": 2.47
     },
     {
       "id": 585,
@@ -2666,6 +2688,28 @@
       "totalXP": 2.435
     },
     {
+      "id": 37,
+      "webName": "Lindel\u00f6f",
+      "position": "DEF",
+      "appXP": 0.907,
+      "attXP": 0.219,
+      "defXP": 1.062,
+      "defConXP": 0.165,
+      "bonXP": 0.07,
+      "totalXP": 2.423
+    },
+    {
+      "id": 419,
+      "webName": "Martinez",
+      "position": "DEF",
+      "appXP": 0.997,
+      "attXP": 0.287,
+      "defXP": 0.982,
+      "defConXP": 0.086,
+      "bonXP": 0.048,
+      "totalXP": 2.401
+    },
+    {
       "id": 562,
       "webName": "Maeda",
       "position": "MID",
@@ -2675,6 +2719,28 @@
       "defConXP": 0.028,
       "bonXP": 0.066,
       "totalXP": 2.386
+    },
+    {
+      "id": 520,
+      "webName": "Bergvall",
+      "position": "MID",
+      "appXP": 1.105,
+      "attXP": 0.59,
+      "defXP": 0.227,
+      "defConXP": 0.288,
+      "bonXP": 0.169,
+      "totalXP": 2.378
+    },
+    {
+      "id": 632,
+      "webName": "Ansah",
+      "position": "FWD",
+      "appXP": 1.164,
+      "attXP": 0.838,
+      "defXP": 0.0,
+      "defConXP": 0.036,
+      "bonXP": 0.319,
+      "totalXP": 2.357
     },
     {
       "id": 101,
@@ -2732,17 +2798,6 @@
       "totalXP": 2.241
     },
     {
-      "id": 458,
-      "webName": "Joelinton",
-      "position": "MID",
-      "appXP": 1.197,
-      "attXP": 0.628,
-      "defXP": 0.134,
-      "defConXP": 0.191,
-      "bonXP": 0.078,
-      "totalXP": 2.227
-    },
-    {
       "id": 532,
       "webName": "Ballard",
       "position": "DEF",
@@ -2754,28 +2809,6 @@
       "totalXP": 2.222
     },
     {
-      "id": 616,
-      "webName": "Bouaddi",
-      "position": "MID",
-      "appXP": 1.262,
-      "attXP": 0.446,
-      "defXP": 0.258,
-      "defConXP": 0.119,
-      "bonXP": 0.125,
-      "totalXP": 2.21
-    },
-    {
-      "id": 207,
-      "webName": "Mingueza",
-      "position": "DEF",
-      "appXP": 0.986,
-      "attXP": 0.153,
-      "defXP": 0.808,
-      "defConXP": 0.203,
-      "bonXP": 0.052,
-      "totalXP": 2.202
-    },
-    {
       "id": 339,
       "webName": "Longstaff",
       "position": "MID",
@@ -2785,17 +2818,6 @@
       "defConXP": 0.035,
       "bonXP": 0.215,
       "totalXP": 2.2
-    },
-    {
-      "id": 632,
-      "webName": "Ansah",
-      "position": "FWD",
-      "appXP": 1.105,
-      "attXP": 0.767,
-      "defXP": 0.0,
-      "defConXP": 0.033,
-      "bonXP": 0.292,
-      "totalXP": 2.197
     },
     {
       "id": 182,
@@ -2818,17 +2840,6 @@
       "defConXP": 0.268,
       "bonXP": 0.11,
       "totalXP": 2.168
-    },
-    {
-      "id": 247,
-      "webName": "Hackney",
-      "position": "MID",
-      "appXP": 1.164,
-      "attXP": 0.475,
-      "defXP": 0.264,
-      "defConXP": 0.171,
-      "bonXP": 0.066,
-      "totalXP": 2.14
     },
     {
       "id": 514,
@@ -2864,6 +2875,17 @@
       "totalXP": 2.134
     },
     {
+      "id": 430,
+      "webName": "Mount",
+      "position": "MID",
+      "appXP": 0.922,
+      "attXP": 0.812,
+      "defXP": 0.178,
+      "defConXP": 0.153,
+      "bonXP": 0.06,
+      "totalXP": 2.125
+    },
+    {
       "id": 465,
       "webName": "Osula",
       "position": "FWD",
@@ -2897,6 +2919,17 @@
       "totalXP": 2.07
     },
     {
+      "id": 247,
+      "webName": "Hackney",
+      "position": "MID",
+      "appXP": 1.127,
+      "attXP": 0.45,
+      "defXP": 0.25,
+      "defConXP": 0.162,
+      "bonXP": 0.063,
+      "totalXP": 2.052
+    },
+    {
       "id": 542,
       "webName": "E.Le F\u00e9e",
       "position": "MID",
@@ -2928,6 +2961,17 @@
       "defConXP": 0.354,
       "bonXP": 0.062,
       "totalXP": 2.027
+    },
+    {
+      "id": 616,
+      "webName": "Bouaddi",
+      "position": "MID",
+      "appXP": 1.176,
+      "attXP": 0.399,
+      "defXP": 0.231,
+      "defConXP": 0.107,
+      "bonXP": 0.111,
+      "totalXP": 2.024
     },
     {
       "id": 491,
@@ -3027,6 +3071,17 @@
       "defConXP": 0.136,
       "bonXP": 0.052,
       "totalXP": 1.902
+    },
+    {
+      "id": 428,
+      "webName": "Cunha",
+      "position": "MID",
+      "appXP": 0.716,
+      "attXP": 0.666,
+      "defXP": 0.186,
+      "defConXP": 0.024,
+      "bonXP": 0.308,
+      "totalXP": 1.899
     },
     {
       "id": 199,
@@ -3194,17 +3249,6 @@
       "totalXP": 1.648
     },
     {
-      "id": 97,
-      "webName": "Jensen",
-      "position": "MID",
-      "appXP": 0.945,
-      "attXP": 0.375,
-      "defXP": 0.179,
-      "defConXP": 0.089,
-      "bonXP": 0.051,
-      "totalXP": 1.639
-    },
-    {
       "id": 125,
       "webName": "Georginio",
       "position": "FWD",
@@ -3225,17 +3269,6 @@
       "defConXP": 0.253,
       "bonXP": 0.097,
       "totalXP": 1.627
-    },
-    {
-      "id": 152,
-      "webName": "Palestra",
-      "position": "DEF",
-      "appXP": 0.817,
-      "attXP": 0.124,
-      "defXP": 0.573,
-      "defConXP": 0.054,
-      "bonXP": 0.04,
-      "totalXP": 1.607
     },
     {
       "id": 7,
@@ -3260,17 +3293,6 @@
       "totalXP": 1.604
     },
     {
-      "id": 419,
-      "webName": "Martinez",
-      "position": "DEF",
-      "appXP": 0.665,
-      "attXP": 0.192,
-      "defXP": 0.655,
-      "defConXP": 0.057,
-      "bonXP": 0.032,
-      "totalXP": 1.601
-    },
-    {
       "id": 617,
       "webName": "Cho",
       "position": "MID",
@@ -3291,17 +3313,6 @@
       "defConXP": 0.101,
       "bonXP": 0.037,
       "totalXP": 1.559
-    },
-    {
-      "id": 440,
-      "webName": "Zirkzee",
-      "position": "FWD",
-      "appXP": 0.837,
-      "attXP": 0.585,
-      "defXP": 0.0,
-      "defConXP": 0.023,
-      "bonXP": 0.095,
-      "totalXP": 1.54
     },
     {
       "id": 25,
@@ -3447,28 +3458,6 @@
       "totalXP": 1.338
     },
     {
-      "id": 356,
-      "webName": "Virgil",
-      "position": "DEF",
-      "appXP": 0.463,
-      "attXP": 0.12,
-      "defXP": 0.522,
-      "defConXP": 0.178,
-      "bonXP": 0.033,
-      "totalXP": 1.316
-    },
-    {
-      "id": 548,
-      "webName": "Rigg",
-      "position": "MID",
-      "appXP": 0.771,
-      "attXP": 0.276,
-      "defXP": 0.132,
-      "defConXP": 0.077,
-      "bonXP": 0.041,
-      "totalXP": 1.297
-    },
-    {
       "id": 329,
       "webName": "Rodon",
       "position": "DEF",
@@ -3477,17 +3466,6 @@
       "defXP": 0.376,
       "defConXP": 0.087,
       "bonXP": 0.031,
-      "totalXP": 1.268
-    },
-    {
-      "id": 520,
-      "webName": "Bergvall",
-      "position": "MID",
-      "appXP": 0.728,
-      "attXP": 0.25,
-      "defXP": 0.096,
-      "defConXP": 0.122,
-      "bonXP": 0.072,
       "totalXP": 1.268
     },
     {
@@ -3511,17 +3489,6 @@
       "defConXP": 0.016,
       "bonXP": 0.045,
       "totalXP": 1.244
-    },
-    {
-      "id": 359,
-      "webName": "Gomez",
-      "position": "DEF",
-      "appXP": 0.669,
-      "attXP": 0.085,
-      "defXP": 0.319,
-      "defConXP": 0.126,
-      "bonXP": 0.029,
-      "totalXP": 1.228
     },
     {
       "id": 347,
@@ -3555,6 +3522,17 @@
       "defConXP": 0.016,
       "bonXP": 0.035,
       "totalXP": 1.16
+    },
+    {
+      "id": 440,
+      "webName": "Zirkzee",
+      "position": "FWD",
+      "appXP": 0.628,
+      "attXP": 0.438,
+      "defXP": 0.0,
+      "defConXP": 0.017,
+      "bonXP": 0.072,
+      "totalXP": 1.155
     },
     {
       "id": 577,
@@ -3766,17 +3744,6 @@
       "totalXP": 0.947
     },
     {
-      "id": 280,
-      "webName": "Coyle",
-      "position": "DEF",
-      "appXP": 0.398,
-      "attXP": 0.076,
-      "defXP": 0.431,
-      "defConXP": 0.015,
-      "bonXP": 0.017,
-      "totalXP": 0.937
-    },
-    {
       "id": 568,
       "webName": "Barco",
       "position": "MID",
@@ -3808,6 +3775,17 @@
       "defConXP": 0.004,
       "bonXP": 0.053,
       "totalXP": 0.868
+    },
+    {
+      "id": 548,
+      "webName": "Rigg",
+      "position": "MID",
+      "appXP": 0.514,
+      "attXP": 0.184,
+      "defXP": 0.088,
+      "defConXP": 0.051,
+      "bonXP": 0.028,
+      "totalXP": 0.865
     },
     {
       "id": 72,
@@ -3852,6 +3830,17 @@
       "defConXP": 0.003,
       "bonXP": 0.017,
       "totalXP": 0.806
+    },
+    {
+      "id": 643,
+      "webName": "Chilwell",
+      "position": "DEF",
+      "appXP": 0.4,
+      "attXP": 0.08,
+      "defXP": 0.246,
+      "defConXP": 0.057,
+      "bonXP": 0.021,
+      "totalXP": 0.803
     },
     {
       "id": 20,

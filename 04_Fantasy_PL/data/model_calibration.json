@@ -1,6 +1,6 @@
 {
   "modelVersion": "v2.0",
-  "updatedAt": "2026-12-30T17:13:11.495836+00:00",
+  "updatedAt": "2026-12-31T03:47:01.814360+00:00",
   "gradedGameweeks": 1,
   "totalObservations": 345,
   "overallMAE": 2.27,
@@ -20,7 +20,7 @@
       "gwAverageScore": 60,
       "bestCaptainName": "Haaland",
       "bestCaptainActualPts": 12,
-      "gradedAt": "2026-12-30T17:13:11.494594+00:00"
+      "gradedAt": "2026-12-31T03:47:01.813706+00:00"
     }
   ],
   "activeSelfCalibration": false

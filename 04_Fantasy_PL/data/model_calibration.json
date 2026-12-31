@@ -1,10 +1,10 @@
 {
   "modelVersion": "v2.0",
-  "updatedAt": "2026-12-31T03:47:01.814360+00:00",
-  "gradedGameweeks": 1,
-  "totalObservations": 345,
-  "overallMAE": 2.27,
-  "top5CaptainAvg": 6.2,
+  "updatedAt": "2026-12-31T17:25:46.077155+00:00",
+  "gradedGameweeks": 2,
+  "totalObservations": 689,
+  "overallMAE": 2.44,
+  "top5CaptainAvg": 5.0,
   "weights": {
     "attackScale": 1.0,
     "defenseScale": 1.0,
@@ -13,6 +13,16 @@
   },
   "recentGameweeks": [
     {
+      "gameweek": 18,
+      "playersGraded": 344,
+      "mae": 2.61,
+      "top5PredictedAvgActual": 3.8,
+      "gwAverageScore": 56,
+      "bestCaptainName": "Silva",
+      "bestCaptainActualPts": 9,
+      "gradedAt": "2026-12-31T17:25:46.076527+00:00"
+    },
+    {
       "gameweek": 17,
       "playersGraded": 345,
       "mae": 2.27,
@@ -20,7 +30,7 @@
       "gwAverageScore": 60,
       "bestCaptainName": "Haaland",
       "bestCaptainActualPts": 12,
-      "gradedAt": "2026-12-31T03:47:01.813706+00:00"
+      "gradedAt": "2026-12-31T17:25:46.008117+00:00"
     }
   ],
   "activeSelfCalibration": false

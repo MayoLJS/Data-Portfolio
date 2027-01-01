@@ -1,6 +1,6 @@
 {
   "gameweek": 19,
-  "frozenAt": "2027-01-01T03:53:54.887463+00:00",
+  "frozenAt": "2027-01-01T17:38:22.969693+00:00",
   "modelVersion": "v2.0",
   "players": [
     {
@@ -1082,17 +1082,6 @@
       "totalXP": 4.813
     },
     {
-      "id": 358,
-      "webName": "Kerkez",
-      "position": "DEF",
-      "appXP": 1.9,
-      "attXP": 0.386,
-      "defXP": 2.083,
-      "defConXP": 0.233,
-      "bonXP": 0.201,
-      "totalXP": 4.802
-    },
-    {
       "id": 183,
       "webName": "Rudoni",
       "position": "MID",
@@ -1973,6 +1962,17 @@
       "totalXP": 3.631
     },
     {
+      "id": 358,
+      "webName": "Kerkez",
+      "position": "DEF",
+      "appXP": 1.425,
+      "attXP": 0.289,
+      "defXP": 1.562,
+      "defConXP": 0.175,
+      "bonXP": 0.151,
+      "totalXP": 3.602
+    },
+    {
       "id": 232,
       "webName": "O'Brien",
       "position": "DEF",
@@ -2004,6 +2004,17 @@
       "defConXP": 0.578,
       "bonXP": 0.061,
       "totalXP": 3.524
+    },
+    {
+      "id": 280,
+      "webName": "Coyle",
+      "position": "DEF",
+      "appXP": 1.528,
+      "attXP": 0.248,
+      "defXP": 1.628,
+      "defConXP": 0.055,
+      "bonXP": 0.062,
+      "totalXP": 3.522
     },
     {
       "id": 256,
@@ -2512,17 +2523,6 @@
       "totalXP": 2.76
     },
     {
-      "id": 280,
-      "webName": "Coyle",
-      "position": "DEF",
-      "appXP": 1.146,
-      "attXP": 0.186,
-      "defXP": 1.221,
-      "defConXP": 0.041,
-      "bonXP": 0.046,
-      "totalXP": 2.642
-    },
-    {
       "id": 54,
       "webName": "Gomes",
       "position": "MID",
@@ -2587,17 +2587,6 @@
       "defConXP": 0.145,
       "bonXP": 0.068,
       "totalXP": 2.549
-    },
-    {
-      "id": 356,
-      "webName": "Virgil",
-      "position": "DEF",
-      "appXP": 0.887,
-      "attXP": 0.26,
-      "defXP": 0.986,
-      "defConXP": 0.336,
-      "bonXP": 0.067,
-      "totalXP": 2.535
     },
     {
       "id": 246,
@@ -3007,17 +2996,6 @@
       "totalXP": 1.935
     },
     {
-      "id": 267,
-      "webName": "Luki\u0107",
-      "position": "MID",
-      "appXP": 1.154,
-      "attXP": 0.297,
-      "defXP": 0.184,
-      "defConXP": 0.234,
-      "bonXP": 0.051,
-      "totalXP": 1.92
-    },
-    {
       "id": 17,
       "webName": "Merino",
       "position": "MID",
@@ -3392,6 +3370,17 @@
       "totalXP": 1.518
     },
     {
+      "id": 541,
+      "webName": "Meunier",
+      "position": "DEF",
+      "appXP": 0.605,
+      "attXP": 0.191,
+      "defXP": 0.582,
+      "defConXP": 0.022,
+      "bonXP": 0.029,
+      "totalXP": 1.43
+    },
+    {
       "id": 440,
       "webName": "Zirkzee",
       "position": "FWD",
@@ -3502,6 +3491,28 @@
       "totalXP": 1.287
     },
     {
+      "id": 548,
+      "webName": "Rigg",
+      "position": "MID",
+      "appXP": 0.747,
+      "attXP": 0.3,
+      "defXP": 0.125,
+      "defConXP": 0.072,
+      "bonXP": 0.042,
+      "totalXP": 1.286
+    },
+    {
+      "id": 267,
+      "webName": "Luki\u0107",
+      "position": "MID",
+      "appXP": 0.769,
+      "attXP": 0.198,
+      "defXP": 0.123,
+      "defConXP": 0.156,
+      "bonXP": 0.034,
+      "totalXP": 1.28
+    },
+    {
       "id": 668,
       "webName": "Tutierov",
       "position": "MID",
@@ -3511,6 +3522,17 @@
       "defConXP": 0.024,
       "bonXP": 0.042,
       "totalXP": 1.271
+    },
+    {
+      "id": 356,
+      "webName": "Virgil",
+      "position": "DEF",
+      "appXP": 0.443,
+      "attXP": 0.13,
+      "defXP": 0.493,
+      "defConXP": 0.168,
+      "bonXP": 0.033,
+      "totalXP": 1.268
     },
     {
       "id": 340,
@@ -3533,17 +3555,6 @@
       "defConXP": 0.034,
       "bonXP": 0.03,
       "totalXP": 1.182
-    },
-    {
-      "id": 77,
-      "webName": "Adli",
-      "position": "MID",
-      "appXP": 0.673,
-      "attXP": 0.335,
-      "defXP": 0.057,
-      "defConXP": 0.024,
-      "bonXP": 0.088,
-      "totalXP": 1.177
     },
     {
       "id": 51,
@@ -3665,6 +3676,17 @@
       "defConXP": 0.006,
       "bonXP": 0.038,
       "totalXP": 1.063
+    },
+    {
+      "id": 576,
+      "webName": "Stroud",
+      "position": "MID",
+      "appXP": 0.593,
+      "attXP": 0.176,
+      "defXP": 0.081,
+      "defConXP": 0.14,
+      "bonXP": 0.029,
+      "totalXP": 1.019
     },
     {
       "id": 644,
@@ -3799,6 +3821,17 @@
       "totalXP": 0.922
     },
     {
+      "id": 77,
+      "webName": "Adli",
+      "position": "MID",
+      "appXP": 0.504,
+      "attXP": 0.251,
+      "defXP": 0.043,
+      "defConXP": 0.018,
+      "bonXP": 0.066,
+      "totalXP": 0.882
+    },
+    {
       "id": 62,
       "webName": "Diakit\u00e9",
       "position": "DEF",
@@ -3830,17 +3863,6 @@
       "defConXP": 0.063,
       "bonXP": 0.022,
       "totalXP": 0.865
-    },
-    {
-      "id": 548,
-      "webName": "Rigg",
-      "position": "MID",
-      "appXP": 0.498,
-      "attXP": 0.2,
-      "defXP": 0.083,
-      "defConXP": 0.048,
-      "bonXP": 0.028,
-      "totalXP": 0.857
     },
     {
       "id": 164,
@@ -3964,6 +3986,17 @@
       "totalXP": 0.728
     },
     {
+      "id": 371,
+      "webName": "Gravenberch",
+      "position": "MID",
+      "appXP": 0.404,
+      "attXP": 0.134,
+      "defXP": 0.063,
+      "defConXP": 0.103,
+      "bonXP": 0.022,
+      "totalXP": 0.727
+    },
+    {
       "id": 29,
       "webName": "M.Bizot",
       "position": "GKP",
@@ -4006,17 +4039,6 @@
       "defConXP": 0.003,
       "bonXP": 0.017,
       "totalXP": 0.721
-    },
-    {
-      "id": 541,
-      "webName": "Meunier",
-      "position": "DEF",
-      "appXP": 0.303,
-      "attXP": 0.096,
-      "defXP": 0.291,
-      "defConXP": 0.011,
-      "bonXP": 0.015,
-      "totalXP": 0.715
     },
     {
       "id": 636,

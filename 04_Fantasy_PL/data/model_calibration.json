@@ -1,6 +1,6 @@
 {
   "modelVersion": "v2.0",
-  "updatedAt": "2026-12-31T17:25:46.077155+00:00",
+  "updatedAt": "2027-01-01T03:53:55.065254+00:00",
   "gradedGameweeks": 2,
   "totalObservations": 689,
   "overallMAE": 2.44,
@@ -20,7 +20,7 @@
       "gwAverageScore": 56,
       "bestCaptainName": "Silva",
       "bestCaptainActualPts": 9,
-      "gradedAt": "2026-12-31T17:25:46.076527+00:00"
+      "gradedAt": "2027-01-01T03:53:55.064430+00:00"
     },
     {
       "gameweek": 17,
@@ -30,7 +30,7 @@
       "gwAverageScore": 60,
       "bestCaptainName": "Haaland",
       "bestCaptainActualPts": 12,
-      "gradedAt": "2026-12-31T17:25:46.008117+00:00"
+      "gradedAt": "2027-01-01T03:53:54.975783+00:00"
     }
   ],
   "activeSelfCalibration": false

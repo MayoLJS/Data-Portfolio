@@ -1,4 +1,5 @@
 Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_FT,Away_Score_FT,Winner
+560730,2027-01-02 12:30:00,2026,Brighton & Hove Albion FC,Manchester United FC,1,0,4,2,HOME_TEAM
 560724,2027-01-01 20:00:00,2026,Leeds United FC,Everton FC,3,0,3,1,HOME_TEAM
 560718,2026-12-30 20:15:00,2026,Ipswich Town FC,Chelsea FC,0,1,0,4,AWAY_TEAM
 560714,2026-12-30 20:15:00,2026,Aston Villa FC,Liverpool FC,2,1,2,5,AWAY_TEAM
@@ -8,8 +9,8 @@ Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_
 560713,2026-12-30 19:30:00,2026,Coventry City FC,Brentford FC,1,2,1,3,AWAY_TEAM
 560712,2026-12-30 19:30:00,2026,Fulham FC,Arsenal FC,1,2,1,2,AWAY_TEAM
 560720,2026-12-29 20:15:00,2026,Everton FC,Manchester City FC,0,0,0,0,DRAW
-560719,2026-12-29 19:30:00,2026,Tottenham Hotspur FC,Brighton & Hove Albion FC,1,1,1,1,DRAW
 560716,2026-12-29 19:30:00,2026,Hull City AFC,Leeds United FC,0,3,0,5,AWAY_TEAM
+560719,2026-12-29 19:30:00,2026,Tottenham Hotspur FC,Brighton & Hove Albion FC,1,1,1,1,DRAW
 560704,2026-12-27 19:00:00,2026,Crystal Palace FC,Arsenal FC,0,0,1,1,DRAW
 560703,2026-12-27 16:30:00,2026,Manchester United FC,Nottingham Forest FC,0,0,2,0,HOME_TEAM
 560706,2026-12-27 14:00:00,2026,Coventry City FC,Chelsea FC,0,1,1,3,AWAY_TEAM
@@ -23,8 +24,8 @@ Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_
 560701,2026-12-21 20:00:00,2026,Chelsea FC,Aston Villa FC,0,2,0,2,AWAY_TEAM
 560699,2026-12-20 16:30:00,2026,Arsenal FC,Manchester United FC,2,1,3,2,HOME_TEAM
 560697,2026-12-20 14:00:00,2026,Sunderland AFC,Crystal Palace FC,0,2,2,2,DRAW
-560693,2026-12-20 14:00:00,2026,Brighton & Hove Albion FC,Ipswich Town FC,1,0,4,0,HOME_TEAM
 560694,2026-12-20 14:00:00,2026,Nottingham Forest FC,Everton FC,1,0,2,1,HOME_TEAM
+560693,2026-12-20 14:00:00,2026,Brighton & Hove Albion FC,Ipswich Town FC,1,0,4,0,HOME_TEAM
 560700,2026-12-19 17:30:00,2026,Liverpool FC,Tottenham Hotspur FC,1,0,2,1,HOME_TEAM
 560698,2026-12-19 15:00:00,2026,AFC Bournemouth,Coventry City FC,1,0,1,1,DRAW
 560696,2026-12-19 15:00:00,2026,Manchester City FC,Hull City AFC,1,0,2,1,HOME_TEAM
@@ -33,9 +34,9 @@ Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_
 560684,2026-12-14 20:00:00,2026,Hull City AFC,Tottenham Hotspur FC,2,0,2,0,HOME_TEAM
 560683,2026-12-13 19:00:00,2026,Crystal Palace FC,Manchester United FC,1,0,2,1,HOME_TEAM
 560687,2026-12-13 16:30:00,2026,Coventry City FC,Aston Villa FC,0,2,0,6,AWAY_TEAM
-560682,2026-12-13 14:00:00,2026,Sunderland AFC,Nottingham Forest FC,1,1,2,2,DRAW
 560688,2026-12-13 14:00:00,2026,Arsenal FC,AFC Bournemouth,1,1,4,1,HOME_TEAM
 560685,2026-12-13 14:00:00,2026,Brighton & Hove Albion FC,Everton FC,1,0,2,1,HOME_TEAM
+560682,2026-12-13 14:00:00,2026,Sunderland AFC,Nottingham Forest FC,1,1,2,2,DRAW
 560689,2026-12-12 17:30:00,2026,Manchester City FC,Chelsea FC,0,1,3,3,DRAW
 560691,2026-12-12 15:00:00,2026,Fulham FC,Brentford FC,0,2,0,2,AWAY_TEAM
 560690,2026-12-12 15:00:00,2026,Liverpool FC,Leeds United FC,0,0,0,0,DRAW
@@ -52,8 +53,8 @@ Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_
 560676,2026-12-05 12:30:00,2026,Chelsea FC,Liverpool FC,1,0,3,0,HOME_TEAM
 560662,2026-12-03 20:00:00,2026,Tottenham Hotspur FC,Fulham FC,0,1,1,1,DRAW
 560667,2026-12-02 20:15:00,2026,Brentford FC,Arsenal FC,0,1,1,1,DRAW
-560666,2026-12-02 20:15:00,2026,Aston Villa FC,Everton FC,0,1,2,1,HOME_TEAM
 560670,2026-12-02 20:15:00,2026,Newcastle United FC,Manchester United FC,1,0,2,1,HOME_TEAM
+560666,2026-12-02 20:15:00,2026,Aston Villa FC,Everton FC,0,1,2,1,HOME_TEAM
 560671,2026-12-02 20:15:00,2026,AFC Bournemouth,Brighton & Hove Albion FC,0,0,0,0,DRAW
 560669,2026-12-02 19:30:00,2026,Manchester City FC,Leeds United FC,2,0,2,0,HOME_TEAM
 560665,2026-12-02 19:30:00,2026,Chelsea FC,Crystal Palace FC,0,0,2,1,HOME_TEAM
@@ -61,10 +62,10 @@ Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_
 560663,2026-12-02 19:30:00,2026,Liverpool FC,Sunderland AFC,1,1,2,1,HOME_TEAM
 560668,2026-12-01 20:00:00,2026,Coventry City FC,Ipswich Town FC,1,0,2,0,HOME_TEAM
 560654,2026-11-29 16:30:00,2026,Arsenal FC,Manchester City FC,1,1,2,2,DRAW
-560661,2026-11-29 14:05:00,2026,Crystal Palace FC,Hull City AFC,0,1,2,3,AWAY_TEAM
 560660,2026-11-29 14:05:00,2026,Sunderland AFC,Tottenham Hotspur FC,0,1,0,2,AWAY_TEAM
-560659,2026-11-29 14:05:00,2026,Brighton & Hove Albion FC,Newcastle United FC,0,1,0,1,AWAY_TEAM
+560661,2026-11-29 14:05:00,2026,Crystal Palace FC,Hull City AFC,0,1,2,3,AWAY_TEAM
 560657,2026-11-29 14:05:00,2026,Fulham FC,AFC Bournemouth,1,1,1,2,AWAY_TEAM
+560659,2026-11-29 14:05:00,2026,Brighton & Hove Albion FC,Newcastle United FC,0,1,0,1,AWAY_TEAM
 560656,2026-11-29 12:00:00,2026,Everton FC,Liverpool FC,1,1,1,1,DRAW
 560653,2026-11-28 17:30:00,2026,Ipswich Town FC,Aston Villa FC,1,2,2,2,DRAW
 560655,2026-11-28 15:00:00,2026,Manchester United FC,Brentford FC,0,2,0,4,AWAY_TEAM
@@ -106,8 +107,8 @@ Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_
 560613,2026-10-25 14:00:00,2026,Crystal Palace FC,Newcastle United FC,0,0,0,2,AWAY_TEAM
 560612,2026-10-25 14:00:00,2026,Liverpool FC,Brighton & Hove Albion FC,2,0,2,0,HOME_TEAM
 560617,2026-10-24 16:30:00,2026,Chelsea FC,Tottenham Hotspur FC,0,0,0,2,AWAY_TEAM
-560618,2026-10-24 14:00:00,2026,Coventry City FC,Fulham FC,0,0,0,1,AWAY_TEAM
 560616,2026-10-24 14:00:00,2026,Arsenal FC,Everton FC,1,0,2,0,HOME_TEAM
+560618,2026-10-24 14:00:00,2026,Coventry City FC,Fulham FC,0,0,0,1,AWAY_TEAM
 560614,2026-10-24 11:30:00,2026,Aston Villa FC,Manchester City FC,1,0,2,1,HOME_TEAM
 560620,2026-10-23 19:00:00,2026,Ipswich Town FC,Nottingham Forest FC,1,1,1,1,DRAW
 560606,2026-10-19 19:00:00,2026,Tottenham Hotspur FC,Coventry City FC,1,0,3,1,HOME_TEAM
@@ -116,19 +117,19 @@ Match_ID,Date,Season,Home_Team,Away_Team,Home_Score_HT,Away_Score_HT,Home_Score_
 560605,2026-10-18 13:00:00,2026,Leeds United FC,Manchester United FC,0,1,1,1,DRAW
 560604,2026-10-18 13:00:00,2026,AFC Bournemouth,Sunderland AFC,1,0,2,0,HOME_TEAM
 560607,2026-10-17 16:30:00,2026,Newcastle United FC,Aston Villa FC,0,1,0,1,AWAY_TEAM
-560602,2026-10-17 14:00:00,2026,Fulham FC,Hull City AFC,1,0,1,0,HOME_TEAM
 560611,2026-10-17 14:00:00,2026,Brentford FC,Liverpool FC,1,0,1,2,AWAY_TEAM
 560610,2026-10-17 14:00:00,2026,Manchester City FC,Ipswich Town FC,2,1,3,2,HOME_TEAM
+560602,2026-10-17 14:00:00,2026,Fulham FC,Hull City AFC,1,0,1,0,HOME_TEAM
 560603,2026-10-17 11:30:00,2026,Everton FC,Chelsea FC,0,0,0,2,AWAY_TEAM
 560597,2026-10-12 19:00:00,2026,Coventry City FC,Newcastle United FC,1,0,4,1,HOME_TEAM
 560598,2026-10-11 15:30:00,2026,Liverpool FC,Manchester City FC,0,0,0,3,AWAY_TEAM
 560596,2026-10-11 13:00:00,2026,Crystal Palace FC,Nottingham Forest FC,2,1,3,1,HOME_TEAM
 560594,2026-10-11 13:00:00,2026,Hull City AFC,Everton FC,0,0,2,2,DRAW
 560600,2026-10-10 16:30:00,2026,Manchester United FC,Tottenham Hotspur FC,0,0,1,1,DRAW
-560601,2026-10-10 14:00:00,2026,Aston Villa FC,Brentford FC,1,1,2,2,DRAW
-560592,2026-10-10 14:00:00,2026,Sunderland AFC,Brighton & Hove Albion FC,0,0,0,2,AWAY_TEAM
-560595,2026-10-10 14:00:00,2026,Chelsea FC,AFC Bournemouth,2,0,5,1,HOME_TEAM
 560599,2026-10-10 14:00:00,2026,Ipswich Town FC,Fulham FC,0,0,2,1,HOME_TEAM
+560595,2026-10-10 14:00:00,2026,Chelsea FC,AFC Bournemouth,2,0,5,1,HOME_TEAM
+560592,2026-10-10 14:00:00,2026,Sunderland AFC,Brighton & Hove Albion FC,0,0,0,2,AWAY_TEAM
+560601,2026-10-10 14:00:00,2026,Aston Villa FC,Brentford FC,1,1,2,2,DRAW
 560593,2026-10-10 11:30:00,2026,Arsenal FC,Leeds United FC,0,0,2,1,HOME_TEAM
 560583,2026-09-20 15:30:00,2026,Fulham FC,Manchester United FC,0,0,1,1,DRAW
 560582,2026-09-20 13:00:00,2026,AFC Bournemouth,Liverpool FC,0,0,0,1,AWAY_TEAM
